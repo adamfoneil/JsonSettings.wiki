@@ -13,7 +13,17 @@
 - Task<T> [LoadAsync](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/JsonFile.cs#L84)
  (string fileName, [ Func<T> ifNotExists ])
 
+# SettingsBase
+# Properties
+- String [Filename](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/SettingsBase.cs#L12)
+# Methods
+- T [Load](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/SettingsBase.cs#L24)
+ ()
+- void [Save](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/SettingsBase.cs#L38)
+ ([ Action<JsonSerializerSettings> updateSettings ])
+
 # JsonSettingsBase
+This is kind of deprecated. Use `SettingsBase` instead.
 ## Properties
 - [Scope](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/JsonSettingsBase.cs#L8) [Scope](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/JsonSettingsBase.cs#L20)
 - String [CompanyName](https://github.com/adamosoftware/JsonSettings/blob/master/JsonSettings.Library/JsonSettingsBase.cs#L25)
